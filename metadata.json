@@ -1,0 +1,6 @@
+{
+  "name": "Akademi Giriş ve ÖABT Çalışma Programı",
+  "description": "Akademi Giriş Sınavı (AGS) ve Özel Eğitim ÖABT sınavları için etkileşimli haftalık çalışma programı, konu takip sistemi, test kitabı ilerleme kaydı ve yapay zeka destekli çalışma koçu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
